@@ -5,9 +5,10 @@
 
 # Cloudflare 103 Early Hints for Root Homepage (LCP Acceleration)
 /
+  Link: </assets/fonts/newsreader-400.woff2>; rel=preload; as=font; type=font/woff2; crossorigin
   Link: </assets/fonts/newsreader-600.woff2>; rel=preload; as=font; type=font/woff2; crossorigin
   Link: </assets/fonts/plus-jakarta-sans-400.woff2>; rel=preload; as=font; type=font/woff2; crossorigin
-  Link: </assets/images/author-portrait-square.webp>; rel=preload; as=image; type=image/webp; fetchpriority=high
+  Link: </assets/images/author-portrait-square.webp>; rel=preload; as=image; type=image/webp
 
 # Cloudflare Pages Caching & Performance Headers
 # Immutable long-term caching for static fonts and images
