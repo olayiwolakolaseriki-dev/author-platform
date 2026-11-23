@@ -66,9 +66,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg</image:loc>
-      <image:title>Olayiwola Kola-Seriki - Speaker &amp; Keynotes</image:title>
-      <image:caption>Speaking and keynote inquiries for Olayiwola Kola-Seriki</image:caption>
+      <image:loc>https://olayiwolakolaseriki.com/assets/images/speaking-fountain-university.jpg</image:loc>
+      <image:title>Olayiwola Kola-Seriki - Keynote Speaker at Fountain University</image:title>
+      <image:caption>Keynote address at Fountain University on skills development and the future of work</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://olayiwolakolaseriki.com/assets/images/speaking-rotary-ikeja.jpg</image:loc>
+      <image:title>Olayiwola Kola-Seriki - Rotary Club of Ikeja Golden Impact Keynote</image:title>
+      <image:caption>Keynote address on enterprise value creation and community resilience</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://olayiwolakolaseriki.com/assets/images/speaking-moonshot-techcabal.jpg</image:loc>
+      <image:title>Olayiwola Kola-Seriki at Moonshot by TechCabal</image:title>
+      <image:caption>Leadership dialogue at Moonshot by TechCabal on fintech and capital architecture</image:caption>
     </image:image>
   </url>
   <url>
@@ -77,9 +87,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg</image:loc>
+      <image:loc>https://olayiwolakolaseriki.com/assets/images/speaking-fountain-university.jpg</image:loc>
       <image:title>Fountain University Keynote Address - Olayiwola Kola-Seriki</image:title>
-      <image:caption>Beyond the Classroom: Skills, Career Development and the Future of Work</image:caption>
+      <image:caption>Beyond the Classroom: Skills, Career Development and the Future of Work at Campus Auditorium, Osogbo</image:caption>
     </image:image>
   </url>
   <url>
@@ -88,9 +98,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg</image:loc>
+      <image:loc>https://olayiwolakolaseriki.com/assets/images/speaking-rotary-ikeja.jpg</image:loc>
       <image:title>Rotary Club of Ikeja Golden Impact Keynote - Olayiwola Kola-Seriki</image:title>
-      <image:caption>Beyond Survival: The Economics of Value Creation, Capital Retention and Community Resilience</image:caption>
+      <image:caption>Beyond Survival: The Economics of Value Creation, Capital Retention and Community Resilience in Ikeja, Lagos</image:caption>
     </image:image>
   </url>
   <url>
