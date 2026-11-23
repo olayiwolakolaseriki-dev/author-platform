@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://olayiwolakolaseriki.com/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -35,9 +35,9 @@
   </url>
   <url>
     <loc>https://olayiwolakolaseriki.com/about/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
     <image:image>
       <image:loc>https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg</image:loc>
       <image:title>Olayiwola Kola-Seriki - Official Author Photograph</image:title>
@@ -62,9 +62,9 @@
   </url>
   <url>
     <loc>https://olayiwolakolaseriki.com/speaking/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
     <image:image>
       <image:loc>https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg</image:loc>
       <image:title>Olayiwola Kola-Seriki - Speaker &amp; Keynotes</image:title>
@@ -72,8 +72,30 @@
     </image:image>
   </url>
   <url>
+    <loc>https://olayiwolakolaseriki.com/speaking/fountain-university-2026/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg</image:loc>
+      <image:title>Fountain University Keynote Address - Olayiwola Kola-Seriki</image:title>
+      <image:caption>Beyond the Classroom: Skills, Career Development and the Future of Work</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://olayiwolakolaseriki.com/speaking/rotary-ikeja-golden-impact/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg</image:loc>
+      <image:title>Rotary Club of Ikeja Golden Impact Keynote - Olayiwola Kola-Seriki</image:title>
+      <image:caption>Beyond Survival: The Economics of Value Creation, Capital Retention and Community Resilience</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://olayiwolakolaseriki.com/contact/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
