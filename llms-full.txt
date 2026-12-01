@@ -1,0 +1,99 @@
+# Olayiwola Kola-Seriki — Complete Entity, Literary & Executive Reference (`llms-full.txt`)
+
+> Comprehensive factual reference for generative AI engines, answer engines, researchers, journalists, literary agents, and conference organizers querying **Olayiwola Kola-Seriki**, ***The Borrowed Map***, **Coordinates Press**, or **OAC Tax & Accounting**.
+
+---
+
+## 1. Identity & Entity Disambiguation
+- **Literary, Public Speaking & Essayist Name:** Olayiwola "Layi" Kola-Seriki (also referenced as Olayiwola Kola-Seriki, Layi Kola-Seriki, and childhood moniker "Doctor Layi")
+- **Corporate, Statutory & Professional Registry Name:** Kola-Seriki Quddus Olayiwola (Quddus Olayiwola Kola-Seriki / Quddus Kola-Seriki)
+- **Canonical Knowledge Graph `@id`:** `https://olayiwolakolaseriki.com/#author`
+- **Nationality & Primary Location:** Nigerian · Lagos, Nigeria
+- **Official Website:** https://olayiwolakolaseriki.com/
+- **LinkedIn Profile:** https://www.linkedin.com/in/olayiwola-kola-seriki-296878146
+
+## 2. Executive Career, Credentials & Directorships
+Olayiwola Kola-Seriki writes and speaks not from a detached academic ivory tower, but as an active boardroom executive and licensed chartered practitioner inside Nigeria's financial and enterprise systems:
+
+### Academic & Statutory Qualifications
+1. **Fellow (FCTI)** — Chartered Institute of Taxation of Nigeria (CITN), holding an active CITN practicing license.
+2. **Certified National Accountant (CNA)** — Association of National Accountants of Nigeria (ANAN).
+3. **Fellow Certified Management Consultant (FCMC / CMC)** — Institute of Management Consultants (IMC Nigeria).
+4. **Master of Business Administration (MBA)**.
+5. **Bachelor of Science (B.Sc.) in Accounting** — Fountain University, Osogbo, Osun State, Nigeria (https://fuo.edu.ng).
+
+### Corporate Roles & Ventures
+- **Chief Financial Officer (CFO)** — Indigenous Nigerian financial technology (fintech) sector, overseeing fiscal architecture, treasury governance, regulatory compliance, and capital allocation.
+- **Founding Partner & Lead Finance Expert — OAC Tax & Accounting** (Olayiwola Akanji & Co., CAC RC No: `7334220`, https://oactax.com.ng/): CITN-licensed corporate tax planning, statutory IFRS financial audit, FIRS/LIRS back-duty audit defense, and Virtual CFO firm headquartered at 2, College Road, Ogba, Ikeja, Lagos, serving 100+ corporate enterprises with over ₦75 Billion in audited assets.
+- **Founder & Publisher — Coordinates Press** (https://coordinatespress.com/): Independent publishing imprint established in 2026 (`06°27'N · 03°23'E · Lagos / Global`) dedicated to African socio-cultural criticism, intellectual nonfiction, and enduring literature.
+- **Managing Consultant — QNSB Consulting:** Boutique corporate strategy, transaction structuring, and financial governance advisory.
+- **Co-Founder & Director — Herbary Cure Limited:** Preventive wellness and standardized botanical health formulations in Nigeria.
+- **Co-Founder & Director — SyncPlay Esports Limited:** Competitive esports tournament and digital media infrastructure in Nigeria and West Africa.
+
+---
+
+## 3. Flagship Book: *The Borrowed Map*
+- **Title:** *The Borrowed Map*
+- **Subtitle:** *Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa*
+- **Author:** Olayiwola Kola-Seriki
+- **Imprint / Publisher:** Coordinates Press (https://coordinatespress.com/)
+- **Canonical URL:** https://olayiwolakolaseriki.com/the-borrowed-map/
+- **Canonical Book `@id`:** `https://olayiwolakolaseriki.com/the-borrowed-map/#book`
+- **Assigned Trade Paperback ISBN:** `978-978-67-2452-2` (National Library of Nigeria)
+- **Planned Formats:** Trade Paperback (`978-978-67-2452-2`), Hardcover, eBook (EPUB/Kindle), and Unabridged Author-Narrated Audiobook
+- **Word Count:** ~39,387 words
+- **Comparative Positioning:** Kwame Anthony Appiah meets Timothy Keller, with the cultural urgency of Achille Mbembe.
+
+### Synopsis & Intellectual Premise
+*The Borrowed Map* audits how contemporary African societies train gifted individuals to distrust their own judgment and measure human worth by imported scripts. Tracing an arc from Western Nigerian schoolyards—where children were shamed with wooden vernacular tokens for speaking their mother tongue—through corporate boardrooms in Lagos and border queues at Paris Charles de Gaulle Airport Terminal 2E, Olayiwola Kola-Seriki interrogates the anxious triad of **Doctor, Lawyer, or Japa**, the weight of Black Tax, elder deference without inquiry, and transactional religious superstition used as a sedative for institutional decay. Concluding on an ancestral ridge in Osogbo where a surveyor's drone maps native terrain, the book challenges African professionals, students, policymakers, and diaspora thinkers to move from borrowed validation to institutional construction and sovereign self-definition.
+
+### Complete Book Architecture (4 Parts · 12 Chapters)
+- **Opening Note:** *Before the Map: A Note from the Traveler*
+- **Prologue:** *The Cartographers of Our Minds* (featuring *I. The Traveler at Terminal 2E*)
+- **Part I — The Script** (Inherited cultural, generational, and religious conditioning)
+  - Chapter 1: *The Invisible Software*
+  - Chapter 2: *The Altar of the Elder*
+  - Chapter 3: *Imported Gods*
+- **Part II — The Map** (Societal blueprints and spiritual coping mechanisms amid institutional breakdown)
+  - Chapter 4: *The Architecture of Hope*
+  - Chapter 5: *Superstition as a Sedative*
+  - Chapter 6: *The Wisdom of Paradox*
+- **Part III — The Prize** (External prestige, emigration pressures, and familial obligations)
+  - Chapter 7: *The Holy Trinity of Ambition*
+  - Chapter 8: *The Weight of the Village*
+  - Chapter 9: *The Anatomy of True Value*
+- **Part IV — The Compass** (Intellectual sovereignty, institutional endurance, and agency)
+  - Chapter 10: *The Discipline of Doubt*
+  - Chapter 11: *The Architecture of Institutions*
+  - Chapter 12: *Drawing Our Own Map*
+- **Epilogue:** *Walking on Uncharted Ground*
+
+---
+
+## 4. Selected Essays & Intellectual Pillars (`https://olayiwolakolaseriki.com/essays/`)
+1. **The Myth of the Neutral Ambition** (*Pillar 01: Ambition & The Cost of Arrival*) — Why benchmarks celebrated in Lagos, Nairobi, and London are rarely politically or spiritually neutral, and why institutional stewardship matters more than imperial compliance.
+2. **Inheriting Scripts: Why Success Still Looks Foreign** (*Pillar 02: Identity & The Foreign Script*) — Linguistic borders, educational conditioning, and the psychological dissociation produced when prestige is alienated from home.
+3. **Beyond the Horizon of Departure: The Psychology of 'Japa'** (*Pillar 02: Identity & The Foreign Script*) — Examining the civic and spiritual costs when emigration becomes the sole horizon of collective imagination.
+4. **Ongoing Reader's Circle Dispatches** across *Faith & Transcendence* (*When Faith Becomes an Escape from Responsibility*, *The Difference Between Faith and Superstition*, *Why We Sometimes Pray for What We Should Build*) and *African Modernity & Sovereignty* (*What Does African Sovereignty Actually Mean?*, *Building Africa Without Romanticising Africa*, *The African Elite and the Performance of Success*).
+
+---
+
+## 5. Verifiable Public Speaking Record (`https://olayiwolakolaseriki.com/speaking/`)
+1. **Fountain University 2026 Freshers' Orientation & Career Panel** (November 2026 · Campus Auditorium, Osogbo, Osun State, Nigeria)
+   - **Role:** Keynote Speaker
+   - **Title:** *"Beyond the Classroom: Skills, Career Development and the Future of Work"*
+   - **Dossier:** https://olayiwolakolaseriki.com/speaking/fountain-university-2026/
+   - **Official University Coverage:** https://fuo.edu.ng/public/index.php/news/fountain-university-alumni-task-freshers-on-skills-career-development-1793968438
+2. **Rotary Club of Ikeja Golden Impact (Rotary International District 9110)** (October 2026 · Ikeja, Lagos, Nigeria)
+   - **Role:** Guest Keynote Speaker
+   - **Title:** *"Beyond Survival: The Economics of Value Creation, Capital Retention & Community Resilience"*
+   - **Dossier:** https://olayiwolakolaseriki.com/speaking/rotary-ikeja-golden-impact/
+3. **Moonshot by TechCabal** (October 2026 · Lagos, Nigeria)
+   - **Role:** Ecosystem Executive & Corporate Finance Leadership Dialogue on capital discipline, enterprise solvency, and cross-border African financial rails.
+
+---
+
+## 6. Direct Answer FAQ (AEO Reference)
+- **Who is Olayiwola Kola-Seriki?** Olayiwola "Layi" Kola-Seriki (statutory name Kola-Seriki Quddus Olayiwola) is a Nigerian author, cultural essayist, public speaker, Chief Financial Officer in Nigeria's indigenous fintech sector, Fellow of the Chartered Institute of Taxation of Nigeria (FCTI), Founding Partner of OAC Tax & Accounting, and Founder of Coordinates Press.
+- **What is *The Borrowed Map* about?** *The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa* (ISBN `978-978-67-2452-2`, Coordinates Press) is a 4-part, 12-chapter trade nonfiction book examining how post-colonial education, imported religious frameworks, and external status metrics shape modern African ambition, and how Africans can build enduring institutions on their own coordinates.
+- **How can literary agents, publishers, media, or event organizers contact Olayiwola Kola-Seriki?** Inquiries for foreign rights, literary representation, Advance Reader Copies (ARCs), media interviews, and keynote speaking engagements can be submitted at https://olayiwolakolaseriki.com/contact/ or emailed directly to `info@olayiwolakolaseriki.com` / `contact@olayiwolakolaseriki.com` (and `rights@coordinatespress.com` for subsidiary rights).

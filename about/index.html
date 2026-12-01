@@ -15,9 +15,14 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context & Entity Summary">
   
   <!-- Open Graph / LinkedIn / Facebook -->
   <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_NG">
+  <meta property="profile:first_name" content="Olayiwola">
+  <meta property="profile:last_name" content="Kola-Seriki">
   <meta property="og:url" content="https://olayiwolakolaseriki.com/about/">
   <meta property="og:site_name" content="Olayiwola Kola-Seriki">
   <meta property="og:title" content="About Olayiwola Kola-Seriki | Corporate Leader, Author & Thinker">
@@ -65,7 +70,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-400.woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/author-portrait.webp" type="image/webp" fetchpriority="high">
   
-  <link rel="stylesheet" href="/assets/css/styles.min.css?v=5">
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v=6">
 </head>
 <body>
 
@@ -194,7 +199,7 @@
         </div>
 
         <!-- Corporate Ventures, Directorships & Enterprise Leadership -->
-        <div style="margin-top: 3.5rem; border: 1px solid var(--border-medium); border-radius: 12px; padding: 2.75rem 2.25rem; background-color: var(--bg-card); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);">
+        <div id="ventures" style="margin-top: 3.5rem; border: 1px solid var(--border-medium); border-radius: 12px; padding: 2.75rem 2.25rem; background-color: var(--bg-card); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);">
           <div style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem;">
             <span class="eyebrow" style="color: var(--accent-terracotta);">Enterprise & Governance</span>
             <span style="font-size: 0.78rem; font-family: var(--font-sans); background: var(--bg-surface); padding: 0.15rem 0.5rem; border-radius: 4px; color: var(--text-muted);">Directorships &amp; Partnerships</span>
@@ -469,142 +474,172 @@
   <!-- End Cloudflare Web Analytics -->
 
   
-  <!-- Schema.org JSON-LD: ProfilePage & Comprehensive Person Entity -->
+  <!-- Schema.org JSON-LD: BreadcrumbList, ProfilePage & Comprehensive Person Entity -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "mainEntity": {
-      "@type": "Person",
-      "@id": "https://olayiwolakolaseriki.com/#author",
-      "name": "Olayiwola Kola-Seriki",
-      "givenName": "Quddus Olayiwola",
-      "familyName": "Kola-Seriki",
-      "additionalName": "Layi",
-      "alternateName": [
-        "Quddus Olayiwola Kola-Seriki",
-        "Kola-Seriki Quddus Olayiwola",
-        "Layi Kola-Seriki",
-        "Doctor Layi",
-        "Quddus Kola-Seriki"
-      ],
-      "url": "https://olayiwolakolaseriki.com/about/",
-      "jobTitle": [
-        "Chief Financial Officer",
-        "Author",
-        "Public Speaker",
-        "Tax & Accounting Advisor",
-        "Management Consultant",
-        "Essayist"
-      ],
-      "description": "Nigerian corporate executive, Chief Financial Officer, tax professional, and author of The Borrowed Map. Founding partner and director across OAC Tax & Accounting, QNSB Consulting, Herbary Cure Limited, and SyncPlay Esports Limited.",
-      "image": [
-        "https://olayiwolakolaseriki.com/assets/images/author-portrait-1200.jpg",
-        "https://olayiwolakolaseriki.com/assets/images/author-portrait-square-1200.jpg",
-        "https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg"
-      ],
-      "alumniOf": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Fountain University, Osogbo",
-          "sameAs": "https://fuo.edu.ng"
-        }
-      ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "CITN Practicing License & Fellow (FCTI)",
-          "credentialCategory": "license",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Chartered Institute of Taxation of Nigeria (CITN)",
-            "url": "https://citn.org"
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://olayiwolakolaseriki.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://olayiwolakolaseriki.com/about/"
           }
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://olayiwolakolaseriki.com/about/#profilepage",
+        "url": "https://olayiwolakolaseriki.com/about/",
+        "name": "About Olayiwola Kola-Seriki | Author of The Borrowed Map",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", "main section p"]
         },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Certified National Accountant (CNA)",
-          "credentialCategory": "professional membership",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Association of National Accountants of Nigeria (ANAN)",
-            "url": "https://anan.org.ng"
-          }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Fellow Certified Management Consultant (FCMC / CMC)",
-          "credentialCategory": "fellowship",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Institute of Management Consultants (IMC Nigeria)",
-            "url": "https://imcnig.org"
-          }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Master of Business Administration (MBA)"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Bachelor of Science (B.Sc.) Accounting"
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://olayiwolakolaseriki.com/#author",
+          "name": "Olayiwola Kola-Seriki",
+          "givenName": "Quddus Olayiwola",
+          "familyName": "Kola-Seriki",
+          "additionalName": "Layi",
+          "nationality": {
+            "@type": "Country",
+            "name": "Nigeria"
+          },
+          "alternateName": [
+            "Quddus Olayiwola Kola-Seriki",
+            "Kola-Seriki Quddus Olayiwola",
+            "Layi Kola-Seriki",
+            "Doctor Layi",
+            "Quddus Kola-Seriki"
+          ],
+          "url": "https://olayiwolakolaseriki.com/about/",
+          "jobTitle": [
+            "Chief Financial Officer",
+            "Author",
+            "Public Speaker",
+            "Chartered Tax Practitioner",
+            "Management Consultant",
+            "Essayist"
+          ],
+          "description": "Nigerian corporate executive, Chief Financial Officer, CITN & FCMC Fellow, ANAN Certified National Accountant, and author of The Borrowed Map. Founding Partner and director across OAC Tax & Accounting, Coordinates Press, QNSB Consulting, Herbary Cure Limited, and SyncPlay Esports Limited.",
+          "image": [
+            "https://olayiwolakolaseriki.com/assets/images/author-portrait-1200.jpg",
+            "https://olayiwolakolaseriki.com/assets/images/author-portrait-square-1200.jpg",
+            "https://olayiwolakolaseriki.com/assets/images/author-portrait.jpg"
+          ],
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Fountain University, Osogbo",
+              "sameAs": "https://fuo.edu.ng"
+            }
+          ],
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "CITN Practicing License & Fellow (FCTI)",
+              "credentialCategory": "license",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Chartered Institute of Taxation of Nigeria (CITN)",
+                "url": "https://citn.org"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Certified National Accountant (CNA)",
+              "credentialCategory": "professional membership",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Association of National Accountants of Nigeria (ANAN)",
+                "url": "https://anan.org.ng"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Fellow Certified Management Consultant (FCMC / CMC)",
+              "credentialCategory": "fellowship",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Institute of Management Consultants (IMC Nigeria)",
+                "url": "https://imcnig.org"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Master of Business Administration (MBA)"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Bachelor of Science (B.Sc.) Accounting"
+            }
+          ],
+          "worksFor": [
+            {
+              "@type": "AccountingService",
+              "@id": "https://oactax.com.ng/#organization",
+              "name": "OAC Tax & Accounting",
+              "url": "https://oactax.com.ng/"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://coordinatespress.com/#organization",
+              "name": "Coordinates Press",
+              "url": "https://coordinatespress.com/"
+            },
+            {
+              "@type": "Organization",
+              "name": "QNSB Consulting"
+            },
+            {
+              "@type": "Organization",
+              "name": "Herbary Cure Limited"
+            },
+            {
+              "@type": "Organization",
+              "name": "SyncPlay Esports Limited"
+            }
+          ],
+          "founder": [
+            {
+              "@id": "https://oactax.com.ng/#organization"
+            },
+            {
+              "@id": "https://coordinatespress.com/#organization"
+            },
+            {
+              "@type": "Organization",
+              "name": "QNSB Consulting"
+            },
+            {
+              "@type": "Organization",
+              "name": "Herbary Cure Limited"
+            },
+            {
+              "@type": "Organization",
+              "name": "SyncPlay Esports Limited"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/olayiwola-kola-seriki-296878146",
+            "https://olayiwolakolaseriki.com/",
+            "https://oactax.com.ng/leadership/",
+            "https://coordinatespress.com/#founder"
+          ]
         }
-      ],
-      "worksFor": [
-        {
-          "@type": "Organization",
-          "name": "OAC Tax & Accounting",
-          "url": "https://oactax.com.ng"
-        },
-        {
-          "@type": "Organization",
-          "name": "QNSB Consulting"
-        },
-        {
-          "@type": "Organization",
-          "name": "Herbary Cure Limited"
-        },
-        {
-          "@type": "Organization",
-          "name": "SyncPlay Esports Limited"
-        },
-        {
-          "@type": "Organization",
-          "name": "Coordinates Press",
-          "url": "https://coordinatespress.com"
-        }
-      ],
-      "founder": [
-        {
-          "@type": "Organization",
-          "name": "OAC Tax & Accounting",
-          "url": "https://oactax.com.ng"
-        },
-        {
-          "@type": "Organization",
-          "name": "QNSB Consulting"
-        },
-        {
-          "@type": "Organization",
-          "name": "Herbary Cure Limited"
-        },
-        {
-          "@type": "Organization",
-          "name": "SyncPlay Esports Limited"
-        },
-        {
-          "@type": "Organization",
-          "name": "Coordinates Press",
-          "url": "https://coordinatespress.com"
-        }
-      ],
-      "sameAs": [
-        "https://www.linkedin.com/in/olayiwola-kola-seriki-296878146",
-        "https://oactax.com.ng",
-        "https://coordinatespress.com",
-        "https://fuo.edu.ng"
-      ]
-    }
+      }
+    ]
   }
   </script>
 </body>

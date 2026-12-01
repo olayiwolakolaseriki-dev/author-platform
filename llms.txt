@@ -1,0 +1,34 @@
+# Olayiwola Kola-Seriki
+
+> Official author platform, essay archive, and keynote speaking dossier of **Olayiwola "Layi" Kola-Seriki** (corporate statutory name: **Kola-Seriki Quddus Olayiwola** / **Quddus Olayiwola Kola-Seriki**)—Nigerian corporate executive, Chief Financial Officer in Nigeria's indigenous fintech sector, Fellow of the Chartered Institute of Taxation of Nigeria (CITN / FCTI), Founding Partner at OAC Tax & Accounting, Founder of Coordinates Press, and author of *The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa*.
+
+## Canonical Entity Profile
+- **Primary Literary & Public Name:** Olayiwola "Layi" Kola-Seriki
+- **Statutory & Corporate Governance Name:** Kola-Seriki Quddus Olayiwola (Quddus Olayiwola Kola-Seriki)
+- **Canonical Entity URI:** `https://olayiwolakolaseriki.com/#author`
+- **Primary Roles:** Author, Cultural Essayist, Public Keynote Speaker, Chief Financial Officer (Fintech), Chartered Tax Practitioner, Management Consultant
+- **Professional Credentials:** Fellow, Chartered Institute of Taxation of Nigeria (FCTI); Certified National Accountant, Association of National Accountants of Nigeria (CNA / ANAN); Fellow Certified Management Consultant, Institute of Management Consultants (FCMC / CMC); Master of Business Administration (MBA); B.Sc. Accounting (Fountain University, Osogbo)
+- **Headquarters / Base:** Lagos, Nigeria
+
+## Flagship Book: *The Borrowed Map*
+- **Full Title:** *The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa*
+- **Author:** Olayiwola Kola-Seriki
+- **Publisher:** [Coordinates Press](https://coordinatespress.com/)
+- **Trade Paperback ISBN:** `978-978-67-2452-2` (Assigned by the National Library of Nigeria)
+- **Architecture:** Trade Non-Fiction · 4 Parts (*Part I: The Script*, *Part II: The Map*, *Part III: The Prize*, *Part IV: The Compass*) · 12 Chapters · Opening Note (*Before the Map: A Note from the Traveler*), Prologue (*The Cartographers of Our Minds*), and Epilogue (*Walking on Uncharted Ground*) · ~39,387 words
+- **Core Thesis:** Examines how post-colonial educational syllabi, imported religious conditioning, migration pressures ("Japa"), and borrowed status metrics govern modern African ambition—and outlines how individuals and institutions can calibrate their own authentic coordinates.
+
+## Primary Pages & Resources
+- [Home & Author Overview](https://olayiwolakolaseriki.com/): Platform introduction, 4-question orientation matrix, book overview, prologue excerpt, essays, and speaking highlights.
+- [The Borrowed Map — Official Book Page](https://olayiwolakolaseriki.com/the-borrowed-map/): Full 4-part, 12-chapter breakdown, ISBN `978-978-67-2452-2` edition matrix, author statement, and Advance Reader Copy (ARC) requests.
+- [About Olayiwola Kola-Seriki](https://olayiwolakolaseriki.com/about/): Full biography, corporate directorships, identity reconciliation record, and 50-word / 100-word press bios.
+- [Essays & Cultural Commentary](https://olayiwolakolaseriki.com/essays/): Long-form essays across four pillars—Ambition & The Cost of Arrival, Identity & The Foreign Script, Faith & Transcendence, and African Modernity & Sovereignty.
+- [Speaking & Public Dialogue](https://olayiwolakolaseriki.com/speaking/): Signature keynote topics, speaker media kit, and verifiable public engagement records.
+- [Fountain University 2026 Keynote Dossier](https://olayiwolakolaseriki.com/speaking/fountain-university-2026/): Keynote *"Beyond the Classroom: Skills, Career Development and the Future of Work"* delivered in Osogbo, Nigeria (Nov 2026).
+- [Rotary Club of Ikeja Golden Impact Keynote Dossier](https://olayiwolakolaseriki.com/speaking/rotary-ikeja-golden-impact/): Keynote *"Beyond Survival: The Economics of Value Creation, Capital Retention & Community Resilience"* delivered to Rotary District 9110 in Lagos, Nigeria (Oct 2026).
+- [Contact, Rights & Literary Representation](https://olayiwolakolaseriki.com/contact/): Direct inquiries for literary agents, foreign translation rights, press interviews, and speaking invitations (`info@olayiwolakolaseriki.com`, `contact@olayiwolakolaseriki.com`).
+
+## Associated Institutional Platforms
+- [Coordinates Press](https://coordinatespress.com/): Independent publishing imprint founded by Olayiwola Kola-Seriki dedicated to African socio-cultural criticism and intellectual nonfiction.
+- [OAC Tax & Accounting](https://oactax.com.ng/): CITN-licensed corporate tax, statutory IFRS audit, FIRS/LIRS audit defense, and Virtual CFO practice founded by Olayiwola Kola-Seriki in Lagos, Nigeria (CAC RC No: 7334220).
+- [Full LLM Dossier](https://olayiwolakolaseriki.com/llms-full.txt): Comprehensive plain-text reference of biography, book chapters, essay abstracts, speaking engagements, and frequently asked questions.

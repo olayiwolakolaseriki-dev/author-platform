@@ -1,4 +1,65 @@
+# robots.txt for https://olayiwolakolaseriki.com/
+# SEO, AEO (Answer Engine Optimization) & GEO (Generative Engine Optimization) Policy
+# Canonical Author Platform of Olayiwola "Layi" Kola-Seriki (Kola-Seriki Quddus Olayiwola)
+
 User-agent: *
 Allow: /
 
+# Search & Answer Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# Generative AI Search & Citation Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
 Sitemap: https://olayiwolakolaseriki.com/sitemap.xml
+
+# Machine-Readable LLM & Generative Engine Context (llmstxt.org standard):
+# Concise Summary: https://olayiwolakolaseriki.com/llms.txt
+# Full Entity & Book Dossier: https://olayiwolakolaseriki.com/llms-full.txt

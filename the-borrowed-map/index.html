@@ -16,9 +16,14 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context & Entity Summary">
   
   <!-- Open Graph / Meta -->
   <meta property="og:type" content="book">
+  <meta property="og:locale" content="en_NG">
+  <meta property="book:isbn" content="978-978-67-2452-2">
+  <meta property="book:author" content="https://olayiwolakolaseriki.com/about/">
   <meta property="og:url" content="https://olayiwolakolaseriki.com/the-borrowed-map/">
   <meta property="og:site_name" content="Olayiwola Kola-Seriki">
   <meta property="og:title" content="The Borrowed Map by Olayiwola Kola-Seriki | Coordinates Press">
@@ -66,7 +71,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/plus-jakarta-sans-400.woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/the-borrowed-map-cover-3d.webp" type="image/webp" fetchpriority="high">
 
-  <link rel="stylesheet" href="/assets/css/styles.min.css?v=5">
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v=6">
 </head>
 <body>
 
@@ -595,6 +600,56 @@
       </div>
     </section>
 
+    <!-- Book FAQ Section (AEO / GEO) -->
+    <section id="book-faq" class="aeo-faq-section" aria-labelledby="bookFaqHeading">
+      <div class="container">
+        <div style="text-align: center; max-width: 680px; margin: 0 auto 2.75rem;">
+          <p class="eyebrow" style="margin-bottom: 0.6rem; color: var(--accent-terracotta);">Reader &amp; Trade Inquiries</p>
+          <h2 id="bookFaqHeading" style="font-size: 2.2rem; margin-bottom: 0.65rem;">Questions About <em>The Borrowed Map</em></h2>
+          <p style="font-size: 1.05rem; color: var(--text-secondary); margin: 0;">
+            Direct answers regarding the book&rsquo;s central thesis, structure, ISBN, editions, and rights availability.
+          </p>
+        </div>
+
+        <div class="aeo-faq-list">
+          <details class="aeo-faq-item" open>
+            <summary class="aeo-faq-question">What is the central argument of <em>The Borrowed Map</em>?</summary>
+            <div class="aeo-faq-answer">
+              <p><em>The Borrowed Map</em> argues that generations of ambitious Africans have measured their intellect, spirituality, and professional worth using inherited colonial curricula, imported religious dogmas, and external status scripts (&ldquo;Doctor, Lawyer, or Japa&rdquo;)—and demonstrates how personal agency and institutional endurance begin when Africans calibrate their own coordinates.</p>
+            </div>
+          </details>
+
+          <details class="aeo-faq-item">
+            <summary class="aeo-faq-question">What is the ISBN and edition format of <em>The Borrowed Map</em>?</summary>
+            <div class="aeo-faq-answer">
+              <p>The Trade Paperback edition of <em>The Borrowed Map</em> carries National Library of Nigeria assigned ISBN <code>978-978-67-2452-2</code>, published by <a href="https://coordinatespress.com" target="_blank" rel="noopener">Coordinates Press</a>. Planned accompanying editions include Hardcover, digital eBook (EPUB / Kindle), and an unabridged author-narrated Audiobook.</p>
+            </div>
+          </details>
+
+          <details class="aeo-faq-item">
+            <summary class="aeo-faq-question">How is <em>The Borrowed Map</em> structured?</summary>
+            <div class="aeo-faq-answer">
+              <p>Spanning approximately 39,387 words, the book opens with <em>Before the Map: A Note from the Traveler</em> and <em>Prologue: The Cartographers of Our Minds</em>, unfolds across four parts and twelve chapters (<em>Part I: The Script</em>, <em>Part II: The Map</em>, <em>Part III: The Prize</em>, and <em>Part IV: The Compass</em>), and concludes with <em>Epilogue: Walking on Uncharted Ground</em>.</p>
+            </div>
+          </details>
+
+          <details class="aeo-faq-item">
+            <summary class="aeo-faq-question">Who is the intended audience for <em>The Borrowed Map</em>?</summary>
+            <div class="aeo-faq-answer">
+              <p>The book is written for African professionals, corporate executives, entrepreneurs, university students, policymakers, diaspora communities, and discerning global readers questioning inherited definitions of faith, prestige, migration, and civilizational progress.</p>
+            </div>
+          </details>
+
+          <details class="aeo-faq-item">
+            <summary class="aeo-faq-question">How can reviewers, booksellers, or foreign publishers request an ARC or inquire about rights?</summary>
+            <div class="aeo-faq-answer">
+              <p>Critics, journalists, academics, and early reviewers can apply for a watermarked digital Advance Reader Copy via the <a href="#arc">ARC Request Form</a> on this page. Foreign translation rights, co-editions, and academic course adoption inquiries should be directed to <a href="mailto:rights@coordinatespress.com">rights@coordinatespress.com</a> or the <a href="/contact/">Contact &amp; Representation page</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- Modal Excerpt Reader -->
@@ -710,11 +765,42 @@
   <!-- End Cloudflare Web Analytics -->
 
   
-  <!-- Schema.org JSON-LD: Dedicated Book & Author Entities -->
+  <!-- Schema.org JSON-LD: Dedicated Book, Breadcrumb, Speakable, Author & FAQPage Entities -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://olayiwolakolaseriki.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The Borrowed Map",
+            "item": "https://olayiwolakolaseriki.com/the-borrowed-map/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://olayiwolakolaseriki.com/the-borrowed-map/#webpage",
+        "url": "https://olayiwolakolaseriki.com/the-borrowed-map/",
+        "name": "The Borrowed Map by Olayiwola Kola-Seriki | Coordinates Press",
+        "mainEntity": {
+          "@id": "https://olayiwolakolaseriki.com/the-borrowed-map/#book"
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", ".aeo-faq-answer"]
+        },
+        "inLanguage": "en"
+      },
       {
         "@type": "Book",
         "@id": "https://olayiwolakolaseriki.com/the-borrowed-map/#book",
@@ -729,10 +815,13 @@
         },
         "publisher": {
           "@type": "Organization",
+          "@id": "https://coordinatespress.com/#organization",
           "name": "Coordinates Press",
-          "url": "https://coordinatespress.com"
+          "url": "https://coordinatespress.com/"
         },
         "inLanguage": "en",
+        "bookFormat": "https://schema.org/Paperback",
+        "wordCount": 39387,
         "genre": [
           "Cultural Criticism",
           "African Studies",
@@ -740,9 +829,12 @@
           "Essays"
         ],
         "isbn": "978-978-67-2452-2",
-        "keywords": "African identity, faith, ambition, post-colonial conditioning, modern Africa, cultural scripts",
-        "description": "An urgent examination of how inherited foreign templates, post-colonial conditioning, and spiritual currents shape ambition and identity in contemporary Africa.",
-        "url": "https://olayiwolakolaseriki.com/the-borrowed-map/"
+        "keywords": "African identity, faith, ambition, post-colonial conditioning, modern Africa, cultural scripts, Japa, Black Tax, Coordinates Press",
+        "description": "An urgent 4-part, 12-chapter examination of how inherited foreign templates, post-colonial conditioning, and spiritual currents shape ambition and identity in contemporary Africa.",
+        "url": "https://olayiwolakolaseriki.com/the-borrowed-map/",
+        "sameAs": [
+          "https://coordinatespress.com/#forthcoming"
+        ]
       },
       {
         "@type": "Person",
@@ -762,11 +854,12 @@
         "jobTitle": [
           "Chief Financial Officer",
           "Author",
-          "Tax & Accounting Advisor",
+          "Public Speaker",
+          "Chartered Tax Practitioner",
           "Management Consultant",
           "Essayist"
         ],
-        "description": "Author of The Borrowed Map, Chief Financial Officer in Nigeria's indigenous fintech sector, CITN & FCMC Fellow, ANAN member, and Partner across OAC Tax & Accounting, QNSB Consulting, Herbary Cure, and SyncPlay Esports.",
+        "description": "Author of The Borrowed Map, Chief Financial Officer in Nigeria's indigenous fintech sector, CITN & FCMC Fellow, ANAN Certified National Accountant, Founding Partner of OAC Tax & Accounting, and Founder of Coordinates Press.",
         "image": [
           "https://olayiwolakolaseriki.com/assets/images/author-portrait-1200.jpg",
           "https://olayiwolakolaseriki.com/assets/images/author-portrait-square-1200.jpg",
@@ -779,99 +872,57 @@
             "sameAs": "https://fuo.edu.ng"
           }
         ],
-        "hasCredential": [
-          {
-            "@type": "EducationalOccupationalCredential",
-            "name": "Fellow (FCTI)",
-            "credentialCategory": "fellowship",
-            "recognizedBy": {
-              "@type": "Organization",
-              "name": "Chartered Institute of Taxation of Nigeria (CITN)",
-              "url": "https://citn.org"
-            }
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "name": "Certified National Accountant (CNA)",
-            "credentialCategory": "professional membership",
-            "recognizedBy": {
-              "@type": "Organization",
-              "name": "Association of National Accountants of Nigeria (ANAN)",
-              "url": "https://anan.org.ng"
-            }
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "name": "Fellow Certified Management Consultant (FCMC / CMC)",
-            "credentialCategory": "fellowship",
-            "recognizedBy": {
-              "@type": "Organization",
-              "name": "Institute of Management Consultants (IMC Nigeria)",
-              "url": "https://imcnig.org"
-            }
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "name": "Master of Business Administration (MBA)"
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "name": "Bachelor of Science (B.Sc.) Accounting"
-          }
-        ],
-        "worksFor": [
-          {
-            "@type": "Organization",
-            "name": "OAC Tax & Accounting",
-            "url": "https://oactax.com.ng"
-          },
-          {
-            "@type": "Organization",
-            "name": "QNSB Consulting"
-          },
-          {
-            "@type": "Organization",
-            "name": "Herbary Cure Limited"
-          },
-          {
-            "@type": "Organization",
-            "name": "SyncPlay Esports Limited"
-          },
-          {
-            "@type": "Organization",
-            "name": "Coordinates Press",
-            "url": "https://coordinatespress.com"
-          }
-        ],
-        "founder": [
-          {
-            "@type": "Organization",
-            "name": "OAC Tax & Accounting",
-            "url": "https://oactax.com.ng"
-          },
-          {
-            "@type": "Organization",
-            "name": "QNSB Consulting"
-          },
-          {
-            "@type": "Organization",
-            "name": "Herbary Cure Limited"
-          },
-          {
-            "@type": "Organization",
-            "name": "SyncPlay Esports Limited"
-          },
-          {
-            "@type": "Organization",
-            "name": "Coordinates Press",
-            "url": "https://coordinatespress.com"
-          }
-        ],
         "sameAs": [
           "https://www.linkedin.com/in/olayiwola-kola-seriki-296878146",
-          "https://oactax.com.ng",
-          "https://coordinatespress.com",
-          "https://fuo.edu.ng"
+          "https://olayiwolakolaseriki.com/",
+          "https://oactax.com.ng/leadership/",
+          "https://coordinatespress.com/#founder"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://olayiwolakolaseriki.com/the-borrowed-map/#book-faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the central argument of The Borrowed Map?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Borrowed Map argues that generations of ambitious Africans have measured their intellect, spirituality, and professional worth using inherited colonial curricula, imported religious dogmas, and external status scripts ('Doctor, Lawyer, or Japa')—and demonstrates how personal agency and institutional endurance begin when Africans calibrate their own coordinates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the ISBN and edition format of The Borrowed Map?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Trade Paperback edition of The Borrowed Map carries National Library of Nigeria assigned ISBN 978-978-67-2452-2, published by Coordinates Press. Planned accompanying editions include Hardcover, digital eBook (EPUB / Kindle), and an unabridged author-narrated Audiobook."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is The Borrowed Map structured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spanning approximately 39,387 words, the book opens with Before the Map: A Note from the Traveler and Prologue: The Cartographers of Our Minds, unfolds across four parts and twelve chapters (Part I: The Script, Part II: The Map, Part III: The Prize, and Part IV: The Compass), and concludes with Epilogue: Walking on Uncharted Ground."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who is the intended audience for The Borrowed Map?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The book is written for African professionals, corporate executives, entrepreneurs, university students, policymakers, diaspora communities, and discerning global readers questioning inherited definitions of faith, prestige, migration, and civilizational progress."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can reviewers, booksellers, or foreign publishers request an ARC or inquire about rights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Critics, journalists, academics, and early reviewers can apply for a watermarked digital Advance Reader Copy via https://olayiwolakolaseriki.com/the-borrowed-map/#arc. Foreign translation rights, co-editions, and academic course adoption inquiries should be directed to rights@coordinatespress.com."
+            }
+          }
         ]
       }
     ]

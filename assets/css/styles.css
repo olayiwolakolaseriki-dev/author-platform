@@ -682,6 +682,97 @@ p {
   color: var(--accent-terracotta);
 }
 
+/* AEO Editorial FAQ Accordion */
+.aeo-faq-section {
+  padding: 4.5rem 0;
+  border-top: 1px solid var(--border-subtle);
+  background-color: var(--bg-canvas);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.aeo-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.aeo-faq-item {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.aeo-faq-item[open] {
+  border-color: var(--border-medium);
+  box-shadow: var(--card-shadow);
+}
+
+.aeo-faq-question {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.25rem 1.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  user-select: none;
+}
+
+.aeo-faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.aeo-faq-question::after {
+  content: "+";
+  font-family: var(--font-sans);
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--accent-terracotta);
+  flex-shrink: 0;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.aeo-faq-item[open] .aeo-faq-question::after {
+  transform: rotate(45deg);
+}
+
+.aeo-faq-question:hover {
+  color: var(--accent-terracotta);
+}
+
+.aeo-faq-answer {
+  padding: 0 1.5rem 1.4rem;
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 1rem;
+}
+
+.aeo-faq-answer p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--text-secondary);
+}
+
+.aeo-faq-answer a {
+  color: var(--accent-terracotta);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
 /* Footer */
 .site-footer {
   margin-top: auto;
