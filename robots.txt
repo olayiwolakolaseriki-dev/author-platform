@@ -4,6 +4,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
 
 # Search & Answer Engine Crawlers
 User-agent: Googlebot

@@ -1,5 +1,27 @@
-# Cloudflare Pages 301 Canonical Redirects
-# Consolidates www and http traffic to canonical https apex
+# Cloudflare Pages 301 Canonical & Alias Redirects
+# Consolidates www, http, and common alias slugs to canonical https routes
+
 https://www.olayiwolakolaseriki.com/* https://olayiwolakolaseriki.com/:splat 301
 http://www.olayiwolakolaseriki.com/* https://olayiwolakolaseriki.com/:splat 301
 http://olayiwolakolaseriki.com/* https://olayiwolakolaseriki.com/:splat 301
+
+/book /the-borrowed-map/ 301
+/book/ /the-borrowed-map/ 301
+/the-book /the-borrowed-map/ 301
+/the-book/ /the-borrowed-map/ 301
+/borrowed-map /the-borrowed-map/ 301
+/borrowed-map/ /the-borrowed-map/ 301
+/bio /about/ 301
+/bio/ /about/ 301
+/blog /essays/ 301
+/blog/ /essays/ 301
+/articles /essays/ 301
+/articles/ /essays/ 301
+/events /speaking/ 301
+/events/ /speaking/ 301
+/keynotes /speaking/ 301
+/keynotes/ /speaking/ 301
+/press /contact/ 301
+/press/ /contact/ 301
+/media-kit /contact/ 301
+/media-kit/ /contact/ 301
