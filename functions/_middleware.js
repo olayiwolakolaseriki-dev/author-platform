@@ -1,5 +1,7 @@
 // Cloudflare Pages Edge Middleware
-// Enforces single-hop 301 canonical apex domain, trailing slashes, and legacy/alias route redirects
+// 1. Enforces single-hop 301 canonical apex domain, trailing slashes, and legacy/alias route redirects
+// 2. Strips Cloudflare Pages project-level beacon (author-platform-cz9.pages.dev) so the domain's
+//    Cloudflare Zone Automatic Setup beacon records all visitor activity under olayiwolakolaseriki.com
 
 const DIRECTORY_ROUTES = new Set([
   '/about',
@@ -35,6 +37,19 @@ const ALIAS_REDIRECTS = new Map([
   ['/inquiries', '/contact/'],
   ['/inquiries/', '/contact/'],
 ]);
+
+class StripPagesBeacon {
+  element(element) {
+    const beacon = element.getAttribute('data-cf-beacon') || '';
+    const src = element.getAttribute('src') || '';
+    if (
+      beacon.includes('8ee9180368b6494e8d95f56746ff97b0') ||
+      (src.includes('static.cloudflareinsights.com/beacon.min.js') && element.getAttribute('type') !== 'module')
+    ) {
+      element.remove();
+    }
+  }
+}
 
 export async function onRequest(context) {
   const url = new URL(context.request.url);
@@ -82,5 +97,14 @@ export async function onRequest(context) {
     return Response.redirect(url.toString(), 301);
   }
 
-  return context.next();
+  const response = await context.next();
+  const contentType = response.headers.get('content-type') || '';
+
+  if (contentType.includes('text/html') && url.hostname === 'olayiwolakolaseriki.com') {
+    return new HTMLRewriter()
+      .on('script[data-cf-beacon]', new StripPagesBeacon())
+      .transform(response);
+  }
+
+  return response;
 }
